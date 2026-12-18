@@ -1,4 +1,4 @@
-# safu_sol
+# safu_solidity
 
 SAFU is a staking pool that pays people back when their crypto is stolen. A user stakes, names the wallet they want covered, and if that wallet is robbed the pool pays out by fixed rules in code, with no vote.
 
@@ -26,8 +26,8 @@ Those rules are the standard. Where this test version differs from them, the new
 Requires [Foundry](https://book.getfoundry.sh/).
 
 ```sh
-git clone --recurse-submodules https://github.com/mrkanchwala/safu_sol
-cd safu_sol
+git clone --recurse-submodules https://github.com/mrkanchwala/safu_solidity
+cd safu_solidity
 forge build
 forge test
 ```
