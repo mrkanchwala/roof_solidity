@@ -1,4 +1,4 @@
-# safu_solidity
+# ROOF Solidity
 
 ROOF was formerly SAFU. Folder and package names in the code still say `safu`.
 
