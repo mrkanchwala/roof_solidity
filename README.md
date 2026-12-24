@@ -1,13 +1,15 @@
 # safu_solidity
 
-SAFU is a staking pool that pays people back when their crypto is stolen. A user stakes, names the wallet they want covered, and if that wallet is robbed the pool pays out by fixed rules in code, with no vote.
+ROOF was formerly SAFU. Folder and package names in the code still say `safu`.
+
+ROOF is a staking pool that pays people back when their crypto is stolen. A user stakes, names the wallet they want covered, and if that wallet is robbed the pool pays out by fixed rules in code, with no vote.
 
 This repo is an early test version of that idea, written in Solidity with Foundry. Stakes are in ETH and earn Lido staking yield while they wait.
 
 **The current, more advanced pools live in two other repos, and both are under a Hashlock security audit now:**
 
-- [safu_multichain](https://github.com/mrkanchwala/safu_multichain): the Stellar pool (Soroban), with USDC stakes, rules set as settings, and Circle CCTP adapters so users on Ethereum and Solana can stake. Its rules: [docs/DESIGN.md](https://github.com/mrkanchwala/safu_multichain/blob/main/docs/DESIGN.md).
-- [safu_solana](https://github.com/mrkanchwala/safu_solana): the Solana pool (Anchor), with USDC stakes and the same rules. Its rules: [How it works](https://github.com/mrkanchwala/safu_solana#how-it-works).
+- [roof_multichain](https://github.com/mrkanchwala/roof_multichain): the Stellar pool (Soroban), with USDC stakes, rules set as settings, and Circle CCTP adapters so users on Ethereum and Solana can stake. Its rules: [docs/DESIGN.md](https://github.com/mrkanchwala/roof_multichain/blob/main/docs/DESIGN.md).
+- [roof_solana](https://github.com/mrkanchwala/roof_solana): the Solana pool (Anchor), with USDC stakes and the same rules. Its rules: [How it works](https://github.com/mrkanchwala/roof_solana#how-it-works).
 
 Those rules are the standard. Where this test version differs from them, the newer pools win.
 
@@ -26,7 +28,7 @@ Those rules are the standard. Where this test version differs from them, the new
 Requires [Foundry](https://book.getfoundry.sh/).
 
 ```sh
-git clone --recurse-submodules https://github.com/mrkanchwala/safu_solidity
+git clone --recurse-submodules https://github.com/mrkanchwala/roof_solidity
 cd safu_solidity
 forge build
 forge test
