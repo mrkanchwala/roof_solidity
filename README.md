@@ -29,7 +29,7 @@ Requires [Foundry](https://book.getfoundry.sh/).
 
 ```sh
 git clone --recurse-submodules https://github.com/mrkanchwala/roof_solidity
-cd safu_solidity
+cd roof_solidity
 forge build
 forge test
 ```
